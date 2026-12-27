@@ -9,8 +9,8 @@
   "name":"o_player",
   "overriddenProperties":[],
   "parent":{
-    "name":"Diplom",
-    "path":"Diplom.yyp",
+    "name":"player",
+    "path":"folders/player.yy",
   },
   "parentObjectId":null,
   "persistent":false,

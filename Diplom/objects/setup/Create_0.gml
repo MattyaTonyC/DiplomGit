@@ -1,6 +1,7 @@
 //
 instance_create_layer( 0,0, "System", cursor )
 instance_create_layer( 0,0, "System", transition )
+instance_create_layer( 0,0, "System", event_handler )
 
 //
 switch (room) {

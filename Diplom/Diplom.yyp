@@ -12,6 +12,7 @@
   "Folders":[
     {"$GMFolder":"","%Name":"assets","folderPath":"folders/assets.yy","name":"assets","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"templates","folderPath":"folders/assets/templates.yy","name":"templates","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"player","folderPath":"folders/player.yy","name":"player","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"system","folderPath":"folders/system.yy","name":"system","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"game_end","folderPath":"folders/system/game_end.yy","name":"game_end","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"game_launch","folderPath":"folders/system/game_launch.yy","name":"game_launch","resourceType":"GMFolder","resourceVersion":"2.0",},
@@ -31,6 +32,7 @@
     {"id":{"name":"font_Bahnschrift","path":"fonts/font_Bahnschrift/font_Bahnschrift.yy",},},
     {"id":{"name":"camera","path":"objects/camera/camera.yy",},},
     {"id":{"name":"cursor","path":"objects/cursor/cursor.yy",},},
+    {"id":{"name":"event_handler","path":"objects/event_handler/event_handler.yy",},},
     {"id":{"name":"menu_game_launch","path":"objects/menu_game_launch/menu_game_launch.yy",},},
     {"id":{"name":"menu_ingame","path":"objects/menu_ingame/menu_ingame.yy",},},
     {"id":{"name":"menu_main","path":"objects/menu_main/menu_main.yy",},},
@@ -43,6 +45,7 @@
     {"id":{"name":"r_template","path":"rooms/r_template/r_template.yy",},},
     {"id":{"name":"r_test001","path":"rooms/r_test001/r_test001.yy",},},
     {"id":{"name":"launch_code","path":"scripts/launch_code/launch_code.yy",},},
+    {"id":{"name":"settings","path":"scripts/settings/settings.yy",},},
     {"id":{"name":"transition_animations","path":"scripts/transition_animations/transition_animations.yy",},},
     {"id":{"name":"ui_funcs","path":"scripts/ui_funcs/ui_funcs.yy",},},
     {"id":{"name":"s_background","path":"sprites/s_background/s_background.yy",},},

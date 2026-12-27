@@ -25,8 +25,8 @@
   "nineSlice":null,
   "origin":4,
   "parent":{
-    "name":"Diplom",
-    "path":"Diplom.yyp",
+    "name":"player",
+    "path":"folders/player.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

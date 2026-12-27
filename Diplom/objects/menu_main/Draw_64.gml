@@ -17,7 +17,7 @@ draw_set_valign(fa_top)
 
 // настройки
 if (keyboard_check_pressed(vk_tab)) show_settings = !show_settings
-if (show_settings) draw_settings( gui_w/2,gui_h/2 )
+draw_settings( gui_w/2,gui_h/2, show_settings )
 
 //
 if (keyboard_check_pressed(vk_escape)) transition.target = r_game_end

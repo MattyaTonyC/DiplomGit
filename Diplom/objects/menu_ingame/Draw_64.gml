@@ -22,7 +22,7 @@ if (pause_menu) {
 	draw_set_valign(fa_top)
 	
 	//
-	if (show_settings) draw_settings( gui_w/2,gui_h/2 )
+	draw_settings( gui_w/2,gui_h/2, show_settings )
 }
 
 // ПАУЗА
@@ -36,5 +36,6 @@ if (!pause_menu) && (pause_menu_prev) {
 	instance_activate_object(camera)
 	instance_activate_layer("Instances")
 	view_set_visible(0,true)
+	
+	show_settings = false
 }
-pause_menu_prev = pause_menu
